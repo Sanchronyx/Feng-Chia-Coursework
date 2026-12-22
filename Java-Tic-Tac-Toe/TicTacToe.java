@@ -351,35 +351,6 @@ public void mouseClicked(MouseEvent e) {
     }
 }
 
-	{
-    if (yourTurn && !unableToCommunicateWithOpponent && !won && !enemyWon) {
-        int x = e.getX() / lengthOfSpace;
-        int y = e.getY() / lengthOfSpace;
-        y *= 3;
-        int position = x + y;
-
-        if (spaces[position] == null) {
-            if (!circle) spaces[position] = "X";
-            else spaces[position] = "O";
-            yourTurn = false;
-            repaint();
-            Toolkit.getDefaultToolkit().sync();
-
-            try {
-                dos.writeInt(position);
-                dos.flush();
-            } catch (IOException e1) {
-                errors++;
-                e1.printStackTrace();
-            }
-
-            System.out.println("DATA WAS SENT");
-            checkForWin();
-            checkForTie();
-        }
-    }
-}
-
 @Override
 public void mousePressed(MouseEvent e) {
 
