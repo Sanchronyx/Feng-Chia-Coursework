@@ -1,0 +1,22 @@
+{% extends "layout.html" %}
+
+{% block body %}
+
+<h1> Registrants</h11>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Sport</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for name in registrants %}
+            <tr>
+                <td> {{ name }} </td>
+                <td>{{ registrants[name] }} </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+
+{% endblock %}

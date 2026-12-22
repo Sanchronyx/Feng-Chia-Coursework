@@ -1,0 +1,14 @@
+{% extends "layout.html" %}
+
+{% block body%}
+
+<h1>Register</h1>
+<form action="/register" method="post">
+    <input autocomplete="off" autofocus name="name" placeholder="Name" type="text">
+        {% for competition in competition %}
+            <input name="competition" type="radio" value= "{{ competition }}"> {{ competition }}
+        {% endfor %}
+    <button type="submit"> Register </button>
+</form>
+
+{% endblock%}

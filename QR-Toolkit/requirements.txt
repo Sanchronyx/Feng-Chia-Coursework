@@ -1,0 +1,9 @@
+opencv-python
+numpy
+pyzbar
+python-docx
+qrcode[pil]
+Pillow
+requests
+ttkbootstrap
+fpdf
